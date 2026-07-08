@@ -1,0 +1,3 @@
+/home/nvt/Workspace/sat-dsp/build/CMakeFiles/my_program.dir
+/home/nvt/Workspace/sat-dsp/build/CMakeFiles/edit_cache.dir
+/home/nvt/Workspace/sat-dsp/build/CMakeFiles/rebuild_cache.dir
